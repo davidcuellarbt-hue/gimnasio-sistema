@@ -1,0 +1,216 @@
+/* 🎨 estilo.css - Tema gris oscuro elegante con dorado suave */
+
+/* Paleta de colores */
+:root {
+  --bg: #0e0f11;             /* fondo principal */
+  --panel: #181a1f;          /* paneles, tablas */
+  --card: #1e2126;           /* tarjetas y formularios */
+  --accent: #d4af37;         /* dorado suave */
+  --accent-hover: #f0c93d;   /* dorado más brillante */
+  --muted: #b5b7bd;          /* texto secundario */
+  --text: #f2f2f2;           /* texto principal */
+  --shadow: rgba(0, 0, 0, 0.6);
+}
+
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  background: linear-gradient(180deg, var(--bg) 0%, #111215 100%);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* 🔝 Barra superior */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 28px;
+  background: var(--panel);
+  box-shadow: 0 2px 6px var(--shadow);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.brand {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--accent);
+  letter-spacing: 1px;
+}
+
+.nav a {
+  color: var(--muted);
+  margin-left: 16px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.nav a:hover {
+  color: var(--accent-hover);
+}
+
+/* 🧩 Contenedor */
+.container {
+  flex: 1;
+  padding: 30px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 28px;
+  color: var(--accent);
+  font-size: 1.8rem;
+  letter-spacing: 1px;
+}
+
+p {
+  color: var(--muted);
+  margin-bottom: 12px;
+}
+
+/* 🪪 Tarjetas */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 14px;
+  padding: 20px;
+  color: inherit;
+  text-decoration: none;
+  box-shadow: 0 4px 14px var(--shadow);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 22px var(--shadow);
+}
+
+.card h3 {
+  color: var(--accent);
+  margin-bottom: 6px;
+}
+
+.card p {
+  color: var(--muted);
+}
+
+/* 🧾 Formularios */
+form {
+  background: var(--card);
+  padding: 22px;
+  border-radius: 12px;
+  color: var(--muted);
+  box-shadow: 0 6px 18px var(--shadow);
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+  color: var(--text);
+  font-size: 0.9rem;
+}
+
+input, select, textarea {
+  width: 100%;
+  margin-top: 6px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: #101215;
+  color: var(--text);
+  outline: none;
+  transition: border 0.2s;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: var(--accent);
+}
+
+button {
+  margin-top: 16px;
+  background: var(--accent);
+  color: #000;
+  font-weight: 600;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+button:hover {
+  background: var(--accent-hover);
+  transform: translateY(-1px);
+}
+
+/* 📋 Tablas */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background: var(--panel);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px var(--shadow);
+}
+
+th, td {
+  padding: 12px 14px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  color: var(--muted);
+}
+
+th {
+  background: var(--card);
+  color: var(--accent);
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 0.5px;
+}
+
+tr:hover td {
+  background: rgba(255, 215, 0, 0.05);
+  color: var(--text);
+}
+
+/* ⚓ Footer */
+.footer {
+  background: var(--panel);
+  text-align: center;
+  padding: 16px;
+  color: var(--muted);
+  margin-top: auto;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* 📱 Responsive */
+@media(max-width: 700px) {
+  .nav { display: none; }
+  .cards { grid-template-columns: 1fr; }
+  .container { padding: 20px; }
+}
+
+
+
+
